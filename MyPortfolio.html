@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nasiet Sohaimy | Portfolio</title>
+<meta name="claude:search" content="Single-page animated personal portfolio for Nasiet Sohaimy, a Computer Science student at Norton University in Phnom Penh. Sections: home, skills, about with animated progress bars, and a contact form. Dark forest green with emerald accents and topographic contour lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gupter:wght@400;500;700&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<script src="script.js"></script>
+<link rel="stylesheet" href="MyPortfolio.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Portfolio</a>
+  <nav class="links" aria-label="Main">
+    <a href="#home" class="active">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <svg class="topo" data-speed="0.12" style="top:70px;left:40%" data-rings="7"></svg>
+  <svg class="topo" data-speed="-0.1" style="bottom:-120px;left:-110px" data-rings="9"></svg>
+  <div class="wrap home-grid">
+    <div>
+      <h1 class="hello">Welcome to <span>Portfolio</span></h1>
+      <p class="intro">I'm a student at Norton University<br>Major Computer Science</p>
+      <h2 class="find">Find me</h2>
+      <div class="socials">
+        <a class="social" href="https://www.facebook.com/share/18vSj7t5oV/" aria-label="Facebook"><span class="ico"><img src="../Image/facebook.png" alt=""></span>Facebook</a>
+        <a class="social" href="https://www.tiktok.com/@sohaimy21?is_from_webapp=1&sender_device=pc" aria-label="TikTok"><span class="ico"><img src="../Image/tiktok.png" alt=""></span>Tik Tok</a>
+      
+      </div>
+    </div>
+    <div class="art">
+      <div class="dots" style="top:8%;left:2%"></div>
+      <div class="dots" style="top:52%;left:-6%;animation-delay:-2s"></div>
+      <img class="photo" src="../Image/Home-Image.png" alt="Nasiet Sohaimy">
+      <div class="vbar"><b>Software Development</b><div class="chev"><i></i><i></i><i></i></div></div>
+      <p class="name">Nasiet<br>Sohaimy</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <svg class="topo" data-speed="0.1" style="top:-100px;right:-100px" data-rings="8"></svg>
+  <svg class="topo" data-speed="-0.12" style="bottom:-130px;left:-120px" data-rings="6"></svg>
+  <div class="wrap">
+    <h2 class="title reveal">Skills</h2>
+    <div class="cards">
+      <article class="card reveal" style="--d:0s">
+        <h3>Programming Languages</h3>
+        <div class="pill"><img src="../Image/Python.png" alt="">Python</div>
+        <div class="pill"><img src="../Image/C++.png" alt="">C++</div>
+        <div class="pill"><img src="../Image/JavaScript.png" alt="">JavaScript</div>
+        <div class="pill"><img src="../Image/Java.png" alt="">Java</div>
+
+      </article>
+      <article class="card reveal" style="--d:0.15s">
+        <h3>Front - End Development</h3>
+        <div class="pill"><img src="../Image/HTML.png" alt="">HTML</div>
+        <div class="pill"><img src="../Image/css.png" alt="">CSS</div>
+        <div class="pill"><img src="../Image/ReactJS.png" alt="">ReactJS</div>
+        <div class="pill"><img src="../Image/Figma.png" alt="">Figma</div>
+        
+      </article>
+      <article class="card reveal" style="--d:0.3s">
+        <h3>Back - End and Database</h3>
+        <div class="pill"><img src="../Image/Laravel.png" alt="">Laravel</div>
+        <div class="pill"><img src="../Image/PHP.png" alt="">PHP</div>
+        <div class="pill"><img src="../Image/Postg.jpg" alt="">PostgreSQL</div>
+        
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <svg class="topo" data-speed="0.1" style="top:-60px;right:-60px" data-rings="9"></svg>
+  <div class="wrap about-grid">
+    <div class="ring reveal from-left">
+      <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="100" style="stroke-dasharray:2.9 1.2"></circle></svg>
+      <img src="../Image/about.jpg" alt="Portrait of Nasiet Sohaimy">
+    </div>
+    <div class="reveal from-right">
+      <h2 class="title">About me</h2>
+      <p>A highly motivated and diligent individual who achieved medium academic results at Norton University (NU), I am seeking employment to enhance my professional skills. My ultimate goals are to build strong relationships with colleagues and to continuously develop myself for further personal growth.</p>
+      <div class="bar"><i data-lucide="terminal"></i><span class="lbl">Python</span><div class="track"><div class="fill" data-w="80"></div></div><em>80%</em></div>
+      <div class="bar"><i data-lucide="cpu"></i><span class="lbl">C++</span><div class="track"><div class="fill" data-w="75"></div></div><em>75%</em></div>
+      <div class="bar"><i data-lucide="coffee"></i><span class="lbl">Java</span><div class="track"><div class="fill" data-w="60"></div></div><em>60%</em></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <svg class="topo" data-speed="0.1" style="top:-80px;right:-80px" data-rings="8"></svg>
+  <div class="wrap">
+    <h2 class="title reveal">Contact</h2>
+    <div class="contact-grid">
+      <div class="info">
+        <div class="info-card reveal from-left" style="--d:0s">
+          <span class="badge"><img src="../Image/email.png" alt=""></span>
+          <div><h4>Email</h4><p>nasietsohaimy@gmail.com</p><a href="mailto:nasietsohaimy@gmail.com">Send Email</a></div>
+        </div>
+        <div class="info-card reveal from-left" style="--d:0.12s">
+          <span class="badge"><img src="../Image/phone.png" alt=""></span>
+          <div><h4>Phone Number</h4><p>+855 710000454</p><a href="tel:+855710000454">Call Now</a></div>
+        </div>
+        <div class="info-card reveal from-left" style="--d:0.24s">
+          <span class="badge"><img src="../Image/Map.png" alt=""></span>
+          <div><h4>Location</h4><p>Ruesey Keo, Phnom Penh City</p><a href="https://www.google.com/maps/search/?api=1&query=Ruesey+Keo+Phnom+Penh" target="_blank" rel="noopener">View Map</a></div>
+        </div>
+      </div>
+      <form id="form" class="reveal from-right" novalidate>
+        <div class="field"><input id="fn" type="text" placeholder="Your Name" autocomplete="name" aria-label="Your Name"><p class="err"></p></div>
+        <div class="field"><input id="fe" type="email" placeholder="Your Email" autocomplete="email" aria-label="Your Email"><p class="err"></p></div>
+        <div class="field"><textarea id="fm" placeholder="Message" aria-label="Message"></textarea><p class="err"></p></div>
+        <button class="send" type="submit">Send Message <i data-lucide="send"></i></button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
